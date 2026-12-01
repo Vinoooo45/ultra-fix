@@ -36,13 +36,13 @@ sections.forEach((section) => observer.observe(section));
 
 /* ===== Floating Music Player ===== */
 (function () {
-  const player  = document.getElementById('music-player');
-  const btn     = document.getElementById('music-btn');
-  const icon    = document.getElementById('music-icon');
-  const audio   = document.getElementById('bg-audio');
-  const bars    = document.getElementById('music-bars');
-  const title   = document.getElementById('music-title');
-  const info    = document.getElementById('music-info');
+  const player = document.getElementById('music-player');
+  const btn = document.getElementById('music-btn');
+  const icon = document.getElementById('music-icon');
+  const audio = document.getElementById('bg-audio');
+  const bars = document.getElementById('music-bars');
+  const title = document.getElementById('music-title');
+  const info = document.getElementById('music-info');
 
   if (!player || !btn || !audio) return;
 
@@ -104,11 +104,11 @@ sections.forEach((section) => observer.observe(section));
 
   player.addEventListener('mouseenter', expand);
   player.addEventListener('mouseleave', collapse);
-  player.addEventListener('focusin',    expand);
-  player.addEventListener('focusout',   collapse);
+  player.addEventListener('focusin', expand);
+  player.addEventListener('focusout', collapse);
 
   /* — Sync state if audio ends or is paused externally — */
-  audio.addEventListener('ended',  () => setPlaying(false));
-  audio.addEventListener('pause',  () => setPlaying(false));
-  audio.addEventListener('play',   () => setPlaying(true));
+  audio.addEventListener('ended', () => setPlaying(false));
+  audio.addEventListener('pause', () => setPlaying(false));
+  audio.addEventListener('play', () => setPlaying(true));
 })();
